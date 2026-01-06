@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.logoContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #05478a;
+  width: 885px;
+}
+
+.logoContainer img {
+  width: 305px;
+  height: 55px;
+}
+
+.loginContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  gap: 20px;
+}
+
+.loginContainer h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  text-align: center;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.inputContainer label {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  align-self: flex-start;
+}
+
+.inputContainer input {
+  width: 100%;
+  height: 41px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.inputContainer input:focus {
+  border: 1px solid #05478a;
+}
+
+.inputContainer button {
+  width: 100%;
+  height: 43px;
+  border-radius: 5px;
+  border: none;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  background-color: #05478a;
+  color: #fff;
+  cursor: pointer;
+}
+
+.errorMessage {
+  color: red;
+  font-size: 14px;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.loadingContainer {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.loadingLeft {
+  flex: 1;
+  background-color: #05478a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loadingLogo {
+  width: 280px;
+}
+
+.loadingRight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  font-family: "Montserrat", sans-serif;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(0, 0, 0, 0.2);
+  border-top-color: #05478a;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 10px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loadingRight p {
+  font-size: 18px;
+  color: #333;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .logoContainer {
+    width: 100%;
+    height: 200px;
+  }
+
+  .loginContainer h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .logoContainer img {
+    width: 220px;
+    height: auto;
+  }
+
+  .loginContainer h1 {
+    font-size: 28px;
+  }
+
+  .inputContainer {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .loginContainer h1 {
+    font-size: 24px;
+  }
+
+  .inputContainer input,
+  .inputContainer button {
+    height: 40px;
+  }
+}
